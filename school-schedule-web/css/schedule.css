@@ -1,0 +1,5 @@
+.schedule-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.schedule-table th,.schedule-table td{border:1px solid #d0d7de;padding:4px;vertical-align:top;font-size:12px;min-height:68px}
+.schedule-cell{min-height:62px;padding:4px;border-radius:6px;cursor:grab}
+.schedule-cell.ok{background:#dafbe1}.schedule-cell.warn{background:#fff8c5}.schedule-cell.bad{background:#ffebe9}
+.small{font-size:11px;color:#57606a}
