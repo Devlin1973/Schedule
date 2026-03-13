@@ -1,0 +1,39 @@
+{
+  "school": {"id":"school_main","name":"Школа №1","startTime":"08:00","endTime":"19:00","maxWindowsTeacher":2,"lessonMinutes":45},
+  "classes": [
+    {"id":"class_5a","name":"5А","grade":5,"shift":1,"profile_id":""},
+    {"id":"class_9a","name":"9А","grade":9,"shift":1,"profile_id":""},
+    {"id":"class_10a","name":"10А","grade":10,"shift":1,"profile_id":"natural"}
+  ],
+  "teachers": [
+    {"id":"teacher_math","name":"Петрова А.В.","subjects":["Математика","Алгебра","Геометрия"],"max_load":36},
+    {"id":"teacher_rus","name":"Сидоров Н.П.","subjects":["Русский язык"],"max_load":36},
+    {"id":"teacher_hist","name":"Кузнецова Е.Л.","subjects":["История","Обществознание","Духовно-нравственная культура России"],"max_load":30}
+  ],
+  "subjects": [
+    {"id":"s_math","name":"Математика","difficulty":5},
+    {"id":"s_alg","name":"Алгебра","difficulty":5},
+    {"id":"s_geo","name":"Геометрия","difficulty":4},
+    {"id":"s_rus","name":"Русский язык","difficulty":4},
+    {"id":"s_hist","name":"История","difficulty":3},
+    {"id":"s_soc","name":"Обществознание","difficulty":3},
+    {"id":"s_dnk","name":"Духовно-нравственная культура России","difficulty":2}
+  ],
+  "classrooms": [
+    {"id":"r101","name":"101","type":"general","capacity":30},
+    {"id":"r102","name":"102","type":"general","capacity":30}
+  ],
+  "schedule_entries": [],
+  "rules": [{"id":"base","maxLessons":8}],
+  "federal_hours": [],
+  "control_works": [],
+  "homework_limits": [],
+  "profiles": [
+    {"id":"natural","name":"Естественно-научный"},
+    {"id":"humanitarian","name":"Гуманитарный"},
+    {"id":"tech","name":"Технологический"},
+    {"id":"socio","name":"Социально-экономический"},
+    {"id":"agro","name":"Агротехнологический"},
+    {"id":"universal","name":"Универсальный"}
+  ]
+}

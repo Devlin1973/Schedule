@@ -1,0 +1,5 @@
+.table-editor table{width:100%;border-collapse:collapse}
+.table-editor th,.table-editor td{border:1px solid #d0d7de;padding:6px;text-align:left;font-size:13px}
+.table-editor input,.table-editor select{width:100%;padding:6px;border:1px solid #d0d7de;border-radius:6px}
+.table-editor .add-row{margin-top:8px}
+.row-delete{background:#ffebe9;border:1px solid #d1242f;color:#d1242f;padding:4px 8px;border-radius:6px}
